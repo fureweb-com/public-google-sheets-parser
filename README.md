@@ -36,7 +36,7 @@ npm i public-google-sheets-parser
 
 ### Testing
 
-Install development dependencies with `yarn install --frozen-lockfile`. These commands work on Windows, macOS, and Linux; npm users can run the same scripts with `npm run <script>`.
+Use Node.js 24.22.1 for local development, as recorded in `.nvmrc`. Install development dependencies with `yarn install --frozen-lockfile`. These commands work on Windows, macOS, and Linux; npm users can run the same scripts with `npm run <script>`.
 
 ```bash
 # Offline-safe unit tests (default)
@@ -58,7 +58,7 @@ yarn coverage
 yarn lint
 ```
 
-Only `test:integration` contacts Google Sheets. The unit suite exercises the real parser with injected responses and tests the Node transport at the HTTPS boundary. `test:dist` rebuilds the checked-in browser bundle before testing it. TypeScript is pinned in the development dependencies so `test:types` does not download a compiler at test time. CI runs lint, coverage, dist, and TypeScript checks on Linux and Windows with Node.js 22 and 24; live integration tests remain opt-in.
+Only `test:integration` contacts Google Sheets. The unit suite exercises the real parser with injected responses and tests the Node transport at the HTTPS boundary. `test:dist` rebuilds the checked-in browser bundle before testing it. TypeScript is pinned in the development dependencies so `test:types` does not download a compiler at test time. CI runs lint, coverage, dist, and TypeScript checks on Linux and Windows with Node.js 22 and 24.22.1; live integration tests remain opt-in.
 
 ### Usage
 
